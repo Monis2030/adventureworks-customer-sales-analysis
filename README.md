@@ -23,7 +23,8 @@ Microsoft's [AdventureWorks sample database](https://learn.microsoft.com/en-us/s
 - **Top customer:** one customer was responsible for approximately $877,107 in cumulative product sales.
 
 ## Query Results Preview
-*(Add a screenshot of a query result here.)*
+<img width="806" height="1210" alt="image" src="https://github.com/user-attachments/assets/2b31724f-1aa3-4d5b-bbfd-bea5c92a1e8a" />
+
 
 ## How to Run
 Install the AdventureWorks database in SQL Server, then run the `.sql` files from this repository in SQL Server Management Studio.
